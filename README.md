@@ -1,20 +1,9 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🥗 AI-Driven Personalized Nutrition Planner
 
-# Run and deploy your AI Studio app
+An intelligent web application that generates personalized meal plans using Artificial Intelligence based on user health data, fitness goals, and dietary preferences.
 
-This contains everything you need to run your app locally.
+📌 Overview
 
-View your app in AI Studio: https://ai.studio/apps/drive/1PUj7JAQk52wGmXqITK1QjXgKCyyDzzvo
+The AI-Driven Personalized Nutrition Planner is built using Flask, MySQL, and Google Generative AI. The system analyzes user inputs such as age, weight, height, fitness goals, and dietary restrictions to generate customized daily meal plans.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+This project demonstrates the integration of AI with a full-stack web application to deliver dynamic, personalized nutrition recommendations.
