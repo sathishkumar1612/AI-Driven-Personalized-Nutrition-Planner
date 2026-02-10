@@ -1,0 +1,7 @@
+{
+  "name": "AI-Driven Personalized Nutrition Planner",
+  "description": "An AI-driven nutrition planner with a clean SaaS landing page and a comprehensive multi-step preference onboarding system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
